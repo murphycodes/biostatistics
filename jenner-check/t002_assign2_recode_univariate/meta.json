@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_assign2_recode_univariate",
+  "source_file": "Assignments/SAS Assignment 2 Code.sas",
+  "source_blob_sha": "3fd5eabf504be9201d4ac65e3ef683d71223093e",
+  "source_commit": "6e4fb1ade171d9ea32e3d9642f8cd4873998074a",
+  "notes": "DATA step recoding (EMPLOY1/HIVTST7/SEATBELT/FALL12MN/MARIJAN1 into derived categorical vars) plus PROC FREQ and PROC UNIVARIATE (incl. noprint histogram); BRFSS xport libname replaced with a small inline mock BRFSS2023 dataset with the same columns."
+}

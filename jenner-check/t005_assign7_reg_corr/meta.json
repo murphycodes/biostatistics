@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_assign7_reg_corr",
+  "source_file": "Assignments/SAS Assignment 7 Code.sas",
+  "source_blob_sha": "143ed1a733e7ecc601e00c41885a4b56264e22dc",
+  "source_commit": "6e4fb1ade171d9ea32e3d9642f8cd4873998074a",
+  "notes": "PROC REG (clb stb), PROC CORR with ODS graphics matrix plot, PROC FREQ with relrisk, and two PROC SURVEYLOGISTIC models (strata/cluster/weight) over binge/sad/male/race_eth/grade/c_evp; local libname replaced with a small inline mock assignData dataset with the same columns."
+}

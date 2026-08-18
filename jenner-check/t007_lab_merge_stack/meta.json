@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_lab_merge_stack",
+  "source_file": "Lab/Bstat2_combine2.sas",
+  "source_blob_sha": "f1dd48919d9ad5d2e674614d6a0e63a93ab1f12f",
+  "source_commit": "6e4fb1ade171d9ea32e3d9642f8cd4873998074a",
+  "notes": "Exercise 1 of the lab: PROC PRINT, one-to-one MERGE by id across 2 and 3 datasets (pre- and post-sort), and vertical stacking (SET) of two region datasets; local 'combine' libname replaced with small inline data1/data2/data3/north/south datasets matching the exercise's column layout."
+}

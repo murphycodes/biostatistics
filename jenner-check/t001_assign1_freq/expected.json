@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-18T00:00:00Z",
+  "_captured_run_id": "r_d2b656b71f4f4fe98669d4bf4fe3251c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: DATA assign1_yrbs2023",
+    "NOTE: Processing inline DATALINES (15 lines)",
+    "NOTE: Read 15 rows from DATALINES.",
+    "NOTE: Wrote assign1_yrbs2023 (15 rows, 2 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

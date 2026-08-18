@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_assign8_logistic_compare",
+  "source_file": "Assignments/SAS Assignment 8 Code.sas",
+  "source_blob_sha": "149b3d97b4f6f06ca31e7e08cd91e6dc8f694f78",
+  "source_commit": "6e4fb1ade171d9ea32e3d9642f8cd4873998074a",
+  "notes": "Sequence of six PROC LOGISTIC nested model comparisons (c_ecig on mh_nogood/ph_nogood/race_eth/bmi_c/male) with CLASS/param=ref; local libname replaced with a small inline mock assignData dataset with the same columns."
+}
