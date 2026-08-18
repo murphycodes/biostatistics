@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_assign3_crosstab_freq",
+  "source_file": "Assignments/SAS Assignment 3 Code.sas",
+  "source_blob_sha": "7e84e2f01d0c68698cdd1b476e247d4f6e796f25",
+  "source_commit": "6e4fb1ade171d9ea32e3d9642f8cd4873998074a",
+  "notes": "Multi-variable recoding (HIVTST7/MARITAL/SEXVAR/GENHLTH/EMPLOY1/RRCLASS3/PRIMINS1) then six two-way PROC FREQ crosstabs against testedHIV; BRFSS xport libname replaced with a small inline mock BRFSS2023 dataset with the same columns."
+}

@@ -1,0 +1,235 @@
+                                                   The FREQ Procedure
+
+                                   Cumulative    Cumulative
+binge    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------
+0                7     46.67            7        46.67
+1                8     53.33           15       100.00
+
+                                  Cumulative    Cumulative
+male    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------
+0               6     40.00            6        40.00
+1               9     60.00           15       100.00
+
+                                      Cumulative    Cumulative
+race_eth    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+0                   5     33.33            5        33.33
+1                   4     26.67            9        60.00
+2                   3     20.00           12        80.00
+3                   3     20.00           15       100.00
+
+                                   Cumulative    Cumulative
+grade    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------
+9                5     33.33            5        33.33
+10               4     26.67            9        60.00
+11               3     20.00           12        80.00
+12               3     20.00           15       100.00
+
+                                 Cumulative    Cumulative
+sad    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------
+0              7     46.67            7        46.67
+1              8     53.33           15       100.00
+
+                                   Cumulative    Cumulative
+c_evp    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------
+0               10     66.67           10        66.67
+1                5     33.33           15       100.00
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: binge                                                
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   5         3.73333      0.74667     Infty    <.0001
+Error                   9         0.00000      0.00000                    
+Corrected Total        14         3.73333                                 
+
+Root MSE           0.00000    R-Square            1.0000
+Dependent Mean       0.53333    Adj R-Sq            1.0000
+Coeff Var          0.00000
+
+                                                         Parameter Estimates                                                          
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|  Standardized Estimate  95% Confidence Limits  95% Confidence Limits
+---------  --------  --------  --------------  --------  --------  ---------------------  ---------------------  ---------------------
+Intercept         1  -0.00000         0.00000     -0.18    0.8597                0.00000               -0.00000                0.00000
+sad               1   1.00000         0.00000     Infty    <.0001                1.00000                1.00000                1.00000
+male              1  -0.00000         0.00000     -0.05    0.9616               -0.00000               -0.00000                0.00000
+race_eth          1  -0.00000         0.00000     -0.14    0.8940               -0.00000               -0.00000                0.00000
+grade             1  -0.00000         0.00000     -0.06    0.9529               -0.00000               -0.00000                0.00000
+c_evp             1   0.00000         0.00000      0.01    0.9919                0.00000               -0.00000                0.00000
+
+                    The CORR Procedure
+          9 Variables:    binge   male   race_eth   grade   sad   c_evp   _stratum   _PSU   p_weight
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+binge           15    0.53333   0.51640     8.00000   0.00000    1.00000
+male            15    0.60000   0.50709     9.00000   0.00000    1.00000
+race_eth        15    1.26667   1.16292    19.00000   0.00000    3.00000
+grade           15   10.26667   1.16292   154.00000   9.00000   12.00000
+sad             15    0.53333   0.51640     8.00000   0.00000    1.00000
+c_evp           15    0.33333   0.48795     5.00000   0.00000    1.00000
+_stratum        15    1.86667   0.83381    28.00000   1.00000    3.00000
+_PSU            15    4.26667   2.25093    64.00000   1.00000    8.00000
+p_weight        15  133.96667  29.15517  2009.50000  95.60000  200.10000
+   Pearson Correlation Coefficients, N = 15
+          Prob > |r| under H0: Rho=0
+               binge      male  race_eth     grade       sad     c_evp  _stratum      _PSU  p_weight
+--------  --------  --------  --------  --------  --------  --------  --------  --------  --------
+binge      1.00000  -0.21822  -0.01586   0.10308   1.00000   0.09449   0.01106   0.11471   0.52646
+              .       0.4346    0.9553    0.7147    <.0001    0.7377    0.9688    0.6840    0.0438
+male      -0.21822   1.00000   0.07268  -0.16958  -0.21822   0.57735   0.20272   0.03755  -0.12610
+            0.4346      .       0.7969    0.5457    0.4346    0.0242    0.4687    0.8943    0.6543
+race_eth  -0.01586   0.07268   1.00000   0.57746  -0.01586   0.33567   0.26028   0.16190   0.28427
+            0.9553    0.7969      .       0.0242    0.9553    0.2213    0.3488    0.5643    0.3045
+grade      0.10308  -0.16958   0.57746   1.00000   0.10308   0.20980   0.11295   0.10733   0.31271
+            0.7147    0.5457    0.0242      .       0.7147    0.4530    0.6886    0.7034    0.2565
+sad        1.00000  -0.21822  -0.01586   0.10308   1.00000   0.09449   0.01106   0.11471   0.52646
+            <.0001    0.4346    0.9553    0.7147      .       0.7377    0.9688    0.6840    0.0438
+c_evp      0.09449   0.57735   0.33567   0.20980   0.09449   1.00000   0.46816   0.17342   0.28853
+            0.7377    0.0242    0.2213    0.4530    0.7377      .       0.0784    0.5365    0.2970
+_stratum   0.01106   0.20272   0.26028   0.11295   0.01106   0.46816   1.00000   0.09641   0.65797
+            0.9688    0.4687    0.3488    0.6886    0.9688    0.0784      .       0.7325    0.0077
+_PSU       0.11471   0.03755   0.16190   0.10733   0.11471   0.17342   0.09641   1.00000   0.06055
+            0.6840    0.8943    0.5643    0.7034    0.6840    0.5365    0.7325      .       0.8303
+p_weight   0.52646  -0.12610   0.28427   0.31271   0.52646   0.28853   0.65797   0.06055   1.00000
+            0.0438    0.6543    0.3045    0.2565    0.0438    0.2970    0.0077    0.8303      .
+                                                   The FREQ Procedure
+
+Table of sad by binge
+
+Frequency
+Percent
+Row Pct
+
+sad |         0 |         1 |      Total
+----+-----------+-----------+-----------
+0   |         7 |         0 |          7
+    |     46.67 |      0.00 |      46.67
+    |    100.00 |      0.00 |     100.00
+----+-----------+-----------+-----------
+1   |         0 |         8 |          8
+    |      0.00 |     53.33 |      53.33
+    |      0.00 |    100.00 |     100.00
+----+-----------+-----------+-----------
+Total |         7 |         8 |         15
+
+
+Relative Risk Estimates
+
+Type                                          Value    95% Lower    95% Upper
+----------------------------------------------------------------------------
+Case-Control (Odds Ratio)                         .            .            .
+Cohort (Col1 Risk)                                .            .            .
+Cohort (Col2 Risk)                           0.0000            .            .
+
+
+                      The SURVEYLOGISTIC Procedure
+
+  Number of Strata                3
+  Number of Clusters              8
+  Number of Observations         15
+  Number of Events                8
+  Number of Non-Events            7
+  Link Function               logit
+  Variance Method            TAYLOR
+
+                Model Fit Statistics
+
+  -2 Log Likelihood          0.0693
+  AIC                       20.0693
+  SC                        27.1498
+
+                  Analysis of Maximum Likelihood Estimates
+
+Parameter                             Estimate       Std Error     t Value    Pr > |t|
+--------------------------------------------------------------------------------------
+Intercept                            -5.738413        1.082555     -5.3008      0.0032
+sad                   1              12.119774        1.172376     10.3378      0.0001
+male                  0              -0.811491        1.300659     -0.6239      0.5600
+race_eth              1               0.981228        1.250930      0.7844      0.4683
+race_eth              2               0.717516        1.865535      0.3846      0.7163
+race_eth              3               0.581570        1.075287      0.5409      0.6118
+grade                 10             -0.527315        1.465727     -0.3598      0.7337
+grade                 11              0.000000                                        
+grade                 12              0.443557        1.762702      0.2516      0.8113
+c_evp                 1              -1.154938        1.497606     -0.7712      0.4754
+--------------------------------------------------------------------------------------
+
+                         Odds Ratio Estimates
+
+Effect                    Odds Ratio
+------------------------------------
+sad 1 vs 0                  >999.999
+male 0 vs 1                   0.4442
+race_eth 1 vs 0               2.6677
+race_eth 2 vs 0               2.0493
+race_eth 3 vs 0               1.7888
+grade 10 vs 9                 0.5902
+grade 11 vs 9                 1.0000
+grade 12 vs 9                 1.5582
+c_evp 1 vs 0                  0.3151
+------------------------------------
+
+                       Association of Predicted Probabilities
+
+  Percent Concordant     100.0
+  Percent Discordant       0.0
+  c Statistic           1.0000
+
+                      The SURVEYLOGISTIC Procedure
+
+  Number of Strata                3
+  Number of Clusters              8
+  Number of Observations         15
+  Number of Events                8
+  Number of Non-Events            7
+  Link Function               logit
+  Variance Method            TAYLOR
+
+                Model Fit Statistics
+
+  -2 Log Likelihood          0.0616
+  AIC                       18.0616
+  SC                        24.4340
+
+                  Analysis of Maximum Likelihood Estimates
+
+Parameter                             Estimate       Std Error     t Value    Pr > |t|
+--------------------------------------------------------------------------------------
+Intercept                            -5.728120        1.074776     -5.3296      0.0031
+sad                   1              12.164867        1.135726     10.7111      0.0001
+male                  0               0.291766        0.258757      1.1276      0.3107
+race_eth              1              -0.147383        0.597619     -0.2466      0.8150
+race_eth              2              -0.480864        1.083783     -0.4437      0.6758
+race_eth              3               0.625060        1.069130      0.5846      0.5842
+grade                 10             -0.602239        1.458600     -0.4129      0.6968
+grade                 11              0.000000                                        
+grade                 12             -0.717608        1.314206     -0.5460      0.6085
+--------------------------------------------------------------------------------------
+
+                         Odds Ratio Estimates
+
+Effect                    Odds Ratio
+------------------------------------
+sad 1 vs 0                  >999.999
+male 0 vs 1                   1.3388
+race_eth 1 vs 0               0.8630
+race_eth 2 vs 0               0.6182
+race_eth 3 vs 0               1.8684
+grade 10 vs 9                 0.5476
+grade 11 vs 9                 1.0000
+grade 12 vs 9                 0.4879
+------------------------------------
+
+                       Association of Predicted Probabilities
+
+  Percent Concordant     100.0
+  Percent Discordant       0.0
+  c Statistic           1.0000

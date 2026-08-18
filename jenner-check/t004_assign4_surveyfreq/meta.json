@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_assign4_surveyfreq",
+  "source_file": "Assignments/SAS Assignment 4 Code.sas",
+  "source_blob_sha": "03b5f76b829d2c3f3f92b362864e9c5acd4637fa",
+  "source_commit": "6e4fb1ade171d9ea32e3d9642f8cd4873998074a",
+  "notes": "Recoding plus PROC SURVEYFREQ with strata/cluster/weight (TAYLOR varmethod) over male/race/mentalHealth/alcoholAbuse/everSmoked/testedHIV; BRFSS xport libname replaced with a small inline mock BRFSS2023 dataset including _STSTR/_PSU/_LLCPWT design variables."
+}

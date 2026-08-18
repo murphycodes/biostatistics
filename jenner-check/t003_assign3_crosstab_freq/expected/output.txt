@@ -1,0 +1,215 @@
+                                                  Ever Tested for HIV
+
+                                                   The FREQ Procedure
+
+                                       Cumulative    Cumulative
+testedHIV    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------
+0                    7     46.67            7        46.67
+1                    8     53.33           15       100.00
+                                                    Martital Status
+
+                                                   The FREQ Procedure
+
+                                     Cumulative    Cumulative
+married    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+0                  8     57.14            8        57.14
+1                  6     42.86           14       100.00
+                                                   Sex of Respondent
+
+                                                   The FREQ Procedure
+
+                                  Cumulative    Cumulative
+male    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------
+0               6     42.86            6        42.86
+1               8     57.14           14       100.00
+                                                  Perception of Health
+
+                                                   The FREQ Procedure
+
+                                              Cumulative    Cumulative
+healthPerception    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------------
+0                           4     28.57            4        28.57
+1                          10     71.43           14       100.00
+                                                   Employment Status
+
+                                                   The FREQ Procedure
+
+                                        Cumulative    Cumulative
+employment    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+0                     3     21.43            3        21.43
+1                     8     57.14           11        78.57
+2                     3     21.43           14       100.00
+                                                  Race and Ethinicity
+
+                                                   The FREQ Procedure
+
+                                  Cumulative    Cumulative
+race    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------
+1               5     35.71            5        35.71
+2               4     28.57            9        64.29
+3               2     14.29           11        78.57
+4               1      7.14           12        85.71
+5               2     14.29           14       100.00
+                                                Insured by Govt. Program
+
+                                                   The FREQ Procedure
+
+                                         Cumulative    Cumulative
+govtInsured    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------
+0                      4     36.36            4        36.36
+1                      7     63.64           11       100.00
+                                                  Sex x Tested for HIV
+
+                                                   The FREQ Procedure
+
+Table of male by testedHIV
+
+Frequency
+Percent
+Row Pct
+
+male |         0 |         1 |      Total
+-----+-----------+-----------+-----------
+0    |         5 |         0 |          5
+     |     45.45 |      0.00 |      45.45
+     |    100.00 |      0.00 |     100.00
+-----+-----------+-----------+-----------
+1    |         0 |         6 |          6
+     |      0.00 |     54.55 |      54.55
+     |      0.00 |    100.00 |     100.00
+-----+-----------+-----------+-----------
+Total |         5 |         6 |         11
+
+                                           Employment Status x Tested for HIV
+
+                                                   The FREQ Procedure
+
+Table of employment by testedHIV
+
+Frequency
+Percent
+Row Pct
+
+employment |         0 |         1 |      Total
+-----------+-----------+-----------+-----------
+0          |         2 |         0 |          2
+           |     18.18 |      0.00 |      18.18
+           |    100.00 |      0.00 |     100.00
+-----------+-----------+-----------+-----------
+1          |         3 |         4 |          7
+           |     27.27 |     36.36 |      63.64
+           |     42.86 |     57.14 |     100.00
+-----------+-----------+-----------+-----------
+2          |         0 |         2 |          2
+           |      0.00 |     18.18 |      18.18
+           |      0.00 |    100.00 |     100.00
+-----------+-----------+-----------+-----------
+Total      |         5 |         6 |         11
+
+                                                  Race x Tested for HIV
+
+                                                   The FREQ Procedure
+
+Table of race by testedHIV
+
+Frequency
+Percent
+Row Pct
+
+race |         0 |         1 |      Total
+-----+-----------+-----------+-----------
+1    |         1 |         2 |          3
+     |      9.09 |     18.18 |      27.27
+     |     33.33 |     66.67 |     100.00
+-----+-----------+-----------+-----------
+2    |         4 |         0 |          4
+     |     36.36 |      0.00 |      36.36
+     |    100.00 |      0.00 |     100.00
+-----+-----------+-----------+-----------
+3    |         0 |         2 |          2
+     |      0.00 |     18.18 |      18.18
+     |      0.00 |    100.00 |     100.00
+-----+-----------+-----------+-----------
+4    |         0 |         1 |          1
+     |      0.00 |      9.09 |       9.09
+     |      0.00 |    100.00 |     100.00
+-----+-----------+-----------+-----------
+5    |         0 |         1 |          1
+     |      0.00 |      9.09 |       9.09
+     |      0.00 |    100.00 |     100.00
+-----+-----------+-----------+-----------
+Total |         5 |         6 |         11
+
+                                            Martial Status x Tested for HIV
+
+                                                   The FREQ Procedure
+
+Table of married by testedHIV
+
+Frequency
+Percent
+Row Pct
+
+married |         0 |         1 |      Total
+--------+-----------+-----------+-----------
+0       |         3 |         2 |          5
+        |     27.27 |     18.18 |      45.45
+        |     60.00 |     40.00 |     100.00
+--------+-----------+-----------+-----------
+1       |         2 |         4 |          6
+        |     18.18 |     36.36 |      54.55
+        |     33.33 |     66.67 |     100.00
+--------+-----------+-----------+-----------
+Total   |         5 |         6 |         11
+
+                                         Perception of Health x Tested for HIV
+
+                                                   The FREQ Procedure
+
+Table of healthPerception by testedHIV
+
+Frequency
+Percent
+Row Pct
+
+healthPerception |         0 |         1 |      Total
+-----------------+-----------+-----------+-----------
+0                |         1 |         0 |          1
+                 |      9.09 |      0.00 |       9.09
+                 |    100.00 |      0.00 |     100.00
+-----------------+-----------+-----------+-----------
+1                |         4 |         6 |         10
+                 |     36.36 |     54.55 |      90.91
+                 |     40.00 |     60.00 |     100.00
+-----------------+-----------+-----------+-----------
+Total            |         5 |         6 |         11
+
+                                       Insured by Govt. Program x Tested for HIV
+
+                                                   The FREQ Procedure
+
+Table of govtInsured by testedHIV
+
+Frequency
+Percent
+Row Pct
+
+govtInsured |         0 |         1 |      Total
+------------+-----------+-----------+-----------
+0           |         1 |         3 |          4
+            |      9.09 |     27.27 |      36.36
+            |     25.00 |     75.00 |     100.00
+------------+-----------+-----------+-----------
+1           |         4 |         3 |          7
+            |     36.36 |     27.27 |      63.64
+            |     57.14 |     42.86 |     100.00
+------------+-----------+-----------+-----------
+Total       |         5 |         6 |         11
+

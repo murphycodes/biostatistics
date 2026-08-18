@@ -1,0 +1,68 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: assign1_yrbs2023
+Observations:  15
+Variables:     2
+
+Variables (in alphabetical order):
+
+  #  Variable  Type    Len  Format  Label
+---  --------  ----  -----  ------  -----
+  1  Q25        Num      8          
+  2  Q8         Num      8          
+
+-------------------------------------------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                Cumulative    Cumulative
+Q8    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------
+1             5     33.33            5        33.33
+2             5     33.33           10        66.67
+3             3     20.00           13        86.67
+4             2     13.33           15       100.00
+                                                   The FREQ Procedure
+
+                                 Cumulative    Cumulative
+Q25    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------
+1              5     33.33            5        33.33
+2              5     33.33           10        66.67
+3              3     20.00           13        86.67
+4              2     13.33           15       100.00
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: BRFSS2023
+Observations:  15
+Variables:     2
+
+Variables (in alphabetical order):
+
+  #  Variable  Type    Len  Format  Label
+---  --------  ----  -----  ------  -----
+  1  CVDINFR4   Num      8          
+  2  _HLTHPL1   Num      8          
+
+-------------------------------------------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                      Cumulative    Cumulative
+CVDINFR4    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+1                   4     26.67            4        26.67
+2                   9     60.00           13        86.67
+7                   1      6.67           14        93.33
+9                   1      6.67           15       100.00
+                                                   The FREQ Procedure
+
+                                      Cumulative    Cumulative
+_HLTHPL1    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+1                  12     80.00           12        80.00
+2                   3     20.00           15       100.00

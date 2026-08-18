@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_assign1_freq",
+  "source_file": "Assignments/SAS Assignment 1 Code.sas",
+  "source_blob_sha": "4338a0d0b3c207d8d0b0d3b0f51367126b523dad",
+  "source_commit": "6e4fb1ade171d9ea32e3d9642f8cd4873998074a",
+  "notes": "PROC CONTENTS + PROC FREQ on YRBS2023 (Q8, Q25) and BRFSS2023 (CVDINFR4, _HLTHPL1); local xport libnames replaced with small inline CSV-backed mock datasets matching the same column names/types."
+}

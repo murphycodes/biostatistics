@@ -1,0 +1,78 @@
+
+  Obs  id  age
+-----  --  ---
+    1   1   25
+    2   2   34
+    3   3   41
+    4   4   29
+    5   5   55
+
+  Obs  id  sex
+-----  --  ---
+    1   1  M
+    2   2  F
+    3   3  F
+    4   4  M
+    5   5  F
+
+  Obs  id  score
+-----  --  -----
+    1   1     88
+    2   2     92
+    3   3     75
+    4   4     81
+    5   5     69
+
+  Obs  id  age  sex
+-----  --  ---  ---
+    1   1   25  M
+    2   2   34  F
+    3   3   41  F
+    4   4   29  M
+    5   5   55  F
+
+  Obs  id  age  sex  score
+-----  --  ---  ---  -----
+    1   1   25  M       88
+    2   2   34  F       92
+    3   3   41  F       75
+    4   4   29  M       81
+    5   5   55  F       69
+
+  Obs  id  age  sex
+-----  --  ---  ---
+    1   1   25  M
+    2   2   34  F
+    3   3   41  F
+    4   4   29  M
+    5   5   55  F
+
+  Obs  id  age  sex  score
+-----  --  ---  ---  -----
+    1   1   25  M       88
+    2   2   34  F       92
+    3   3   41  F       75
+    4   4   29  M       81
+    5   5   55  F       69
+
+  Obs  id  region  sales
+-----  --  ------  -----
+    1   1  North    1200
+    2   2  North    1500
+    3   3  North     980
+
+  Obs  id  region  sales
+-----  --  ------  -----
+    1   6  South    1100
+    2   7  South    1350
+    3   8  South     990
+
+  Obs  id  region  sales
+-----  --  ------  -----
+    1   1  North    1200
+    2   2  North    1500
+    3   3  North     980
+    4   6  South    1100
+    5   7  South    1350
+    6   8  South     990
+
